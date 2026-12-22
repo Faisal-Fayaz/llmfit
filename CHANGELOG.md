@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.28](https://github.com/AlexsJones/llmfit/compare/v1.1.27...v1.1.28) (2026-12-22)
+
+
+### Features
+
+* **cli:** add --codes to plan and storage JSON output ([#1447](https://github.com/AlexsJones/llmfit/issues/1447)) ([1a05b85](https://github.com/AlexsJones/llmfit/commit/1a05b85f350eb9eadb96d60a0e68a447bc53503e))
+
+
+### Bug Fixes
+
+* **hardware:** treat the Panther Lake Arc B390/B370 as an integrated GPU ([#1460](https://github.com/AlexsJones/llmfit/issues/1460)) ([dcc8fd2](https://github.com/AlexsJones/llmfit/commit/dcc8fd237246d297c8c31298ed361d29dbf16787)), closes [#1449](https://github.com/AlexsJones/llmfit/issues/1449)
+* **tui:** keep unit tests off the user's saved state ([#1463](https://github.com/AlexsJones/llmfit/issues/1463)) ([0fa3686](https://github.com/AlexsJones/llmfit/commit/0fa3686ff9856975560f9ae2a7df3356ef564c4a))
+
 ## [1.1.27](https://github.com/AlexsJones/llmfit/compare/v1.1.26...v1.1.27) (2026-12-21)
 
 
